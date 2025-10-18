@@ -32,14 +32,7 @@ This app allows users to search for any city and view **real-time weather detail
 
 ---
 
-## 🔑 API Keys
 
-The project uses two API keys:
-
-- **OpenWeatherMap API** → Current weather, air pollution data  
-- **Weatherbit API** → Forecast and UV index  
-
----
 
 ## 💻 How to Run the Project
 
@@ -64,7 +57,7 @@ The project uses two API keys:
 ![Home Page](assets/readmeImages/home.png)
 
 ### 🌦️ Weather Result
-![Weather Result](assets/readmeImages/weather-result.png)
+![Weather Result](assets/readmeImages/successView.png)
 
 ### ❌ Invalid City / Error
 ![Error](assets/readmeImages/error.png)
@@ -84,7 +77,7 @@ The project uses two API keys:
 Fullstack Developer | NxtWave CCBP 4.0 Learner  
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-black?logo=github)](https://github.com/ashruthg)  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://linkedin.com/in/your-profile)
+
 
 ---
 
